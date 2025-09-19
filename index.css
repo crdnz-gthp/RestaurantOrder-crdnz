@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+} 
+.container{
+    width:380px;
+    margin:auto;
+    /* background-color: red; */
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    border:2px solid black;
+    border-radius: 12px;
+}
+img{
+    border-top-left-radius:12px;
+    border-top-right-radius:12px;
+
+}
+#main,#footer{
+    display:flex;
+    flex-direction: column;
+    justify-content:center;  
+    text-align: center;
+}
+img {
+    width:100%;
+    height: 150px;
+}
+#footer {
+    width:90%;
+    height: 270px;    
+}
+#lastcomment{
+  background-color: #9be8ce;
+  padding:20px;
+  letter-spacing: -1px;
+}
+#btn{
+    height: 30px;
+    background-color: #00de94;
+    color:white;
+    padding-top:4%;
+}
+#menu{
+    width:100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:space-between;
+    border-bottom:1px solid gray ;
+    
+}
+#menuText{
+    width:250px;
+    display:flex;
+    flex-direction: column;
+    align-items: start;
+}
+#iconMeal{
+font-size: 40px;
+}
+#name,#indgr,#price,#iconPlus{
+    margin:5px;
+    display:flex;
+    justify-content: flex-start;
+}
+
+/* Button used to open the contact form - fixed at the bottom of the page */
+.open-button {
+  background-color: #555;
+  color: white;
+  padding: 16px 20px;
+  border: none;
+  cursor: pointer;
+  opacity: 0.8;
+  position: fixed;
+  bottom: 23px;
+  right: 28px;
+  width: 280px;
+}
+
+/* The popup form - hidden by default */
+.form-popup {
+  width:80%;
+  height: 20%;
+  display: none;
+  position: fixed;
+  bottom:400px;
+  right: 20px;
+  border: 3px solid #f1f1f1;
+  z-index: 9;
+}
+
+/* Add styles to the form container */
+.form-container {
+  max-width: 300px;
+  padding: 10px;
+  background-color: white;
+}
+
+/* Full-width input fields */
+.form-container input[type=text], .form-container input[type=number] {
+  width: 90%;
+  padding: 5px;
+  margin: 3px 0 12px 0;
+  border: none;
+  background: #f1f1f1;
+}
+
+/* When the inputs get focus, do something */
+.form-container input[type=text]:focus, .form-container input[type=number]:focus {
+  background-color: #ddd;
+  outline: none;
+}
+
+/* Set a style for the submit/login button */
+.form-container .btn {
+  background-color: #04AA6D;
+  color: white;
+  padding: 8px 10px;
+  border: none;
+  cursor: pointer;
+  width: 95%;
+  margin-bottom:10px;
+  opacity: 0.8;
+}
+
+/* Add a red background color to the cancel button */
+.form-container .cancel {
+  background-color: red;
+}
+
+/* Add some hover effects to buttons */
+.form-container .btn:hover, .open-button:hover {
+  opacity: 1;
+}
+#stars{
+  font-size: x-large;
+  display:flex;
+  flex-direction:row;
+  justify-content: center;
+  width:100%;
+  height: 50px;
+}
+.square{
+  position:relative;
+  width:30px;
+  height:30px;
+  /* border:1px solid black; */
+  display:flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  opacity:0.2;
+  background-color: lightgray;
+  border-radius:50%;
+}
+.star{
+  position:relative;
+}
+
